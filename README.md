@@ -4,23 +4,6 @@ A government social support portal front-end built with **React + Vite**, featur
 
 ---
 
-## Features
-
-| Feature                  | Details                                                                |
-| ------------------------ | ---------------------------------------------------------------------- |
-| **3-Step Form Wizard**   | Personal Info → Family & Financial → Situation Descriptions            |
-| **Progress Bar**         | Visual step indicator with completion tracking                         |
-| **Validation**           | React Hook Form + Yup — required fields, email, phone, national ID     |
-| **AI Writing Assistant** | "Help Me Write" button on Step 3 calls OpenAI GPT-3.5-turbo            |
-| **AI Modal**             | Accept / Edit / Discard suggestion; graceful error + timeout handling  |
-| **Internationalization** | English (LTR) and Arabic (RTL) via react-i18next                       |
-| **Responsive**           | Mobile → tablet → desktop via Tailwind CSS                             |
-| **Accessibility**        | ARIA roles, `aria-required`, `aria-invalid`, `aria-live`, keyboard nav |
-| **Progress Persistence** | Form state saved to `localStorage` on every step change                |
-| **Mock Submission**      | Simulated API call returns a reference number                          |
-
----
-
 ## Tech Stack
 
 - **React 19** + **Vite 8**
@@ -69,38 +52,6 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 ```bash
 npm run build
 npm run preview
-```
-
----
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── common/
-│   │   └── FormField.jsx          # Reusable label + error wrapper
-│   ├── AIAssistantModal.jsx        # AI suggestion popup
-│   ├── LanguageSwitcher.jsx        # EN ↔ AR toggle
-│   ├── ProgressBar.jsx             # Step indicator
-│   ├── StepPersonalInfo.jsx        # Step 1 form
-│   ├── StepFamilyFinancial.jsx     # Step 2 form
-│   └── StepSituation.jsx           # Step 3 form with AI buttons
-├── context/
-│   └── FormContext.jsx             # Global form state + localStorage
-├── i18n/
-│   ├── index.js                    # i18next configuration
-│   └── locales/
-│       ├── en.json                 # English strings
-│       └── ar.json                 # Arabic strings
-├── pages/
-│   ├── FormPage.jsx                # Wizard shell + step routing
-│   └── SuccessPage.jsx             # Post-submission confirmation
-├── utils/
-│   └── api.js                      # OpenAI call + mock submit
-├── App.jsx                         # Root layout + language sync
-├── index.css                       # Tailwind directives + component classes
-└── main.jsx                        # React entry point
 ```
 
 ---
