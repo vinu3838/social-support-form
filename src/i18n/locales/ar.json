@@ -1,0 +1,116 @@
+{
+  "app": {
+    "title": "بوابة الدعم الاجتماعي",
+    "subtitle": "طلب المساعدة المالية",
+    "step": "الخطوة",
+    "of": "من"
+  },
+  "nav": {
+    "language": "English"
+  },
+  "steps": {
+    "personal": "المعلومات الشخصية",
+    "family": "الأسرة والمالية",
+    "situation": "وضعك الراهن"
+  },
+  "personal": {
+    "title": "المعلومات الشخصية",
+    "name": "الاسم الكامل",
+    "namePlaceholder": "أدخل اسمك القانوني الكامل",
+    "nationalId": "رقم الهوية الوطنية",
+    "nationalIdPlaceholder": "أدخل رقم هويتك الوطنية",
+    "dob": "تاريخ الميلاد",
+    "gender": "الجنس",
+    "genderPlaceholder": "اختر الجنس",
+    "genderMale": "ذكر",
+    "genderFemale": "أنثى",
+    "genderOther": "آخر / أفضل عدم الإفصاح",
+    "address": "عنوان الشارع",
+    "addressPlaceholder": "أدخل عنوان الشارع",
+    "city": "المدينة",
+    "cityPlaceholder": "أدخل مدينتك",
+    "state": "المحافظة / الولاية",
+    "statePlaceholder": "أدخل محافظتك أو ولايتك",
+    "country": "الدولة",
+    "countryPlaceholder": "أدخل دولتك",
+    "phone": "رقم الهاتف",
+    "phonePlaceholder": "+1 234 567 8900",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "you@example.com"
+  },
+  "family": {
+    "title": "معلومات الأسرة والوضع المالي",
+    "maritalStatus": "الحالة الاجتماعية",
+    "maritalPlaceholder": "اختر الحالة الاجتماعية",
+    "single": "أعزب / عزباء",
+    "married": "متزوج / متزوجة",
+    "divorced": "مطلق / مطلقة",
+    "widowed": "أرمل / أرملة",
+    "dependents": "عدد المعالين",
+    "dependentsPlaceholder": "مثال: 2",
+    "employmentStatus": "الوضع الوظيفي",
+    "employmentPlaceholder": "اختر الوضع الوظيفي",
+    "employed": "موظف (دوام كامل)",
+    "partTime": "موظف (دوام جزئي)",
+    "selfEmployed": "يعمل لحسابه الخاص",
+    "unemployed": "عاطل عن العمل",
+    "retired": "متقاعد",
+    "student": "طالب / طالبة",
+    "monthlyIncome": "الدخل الشهري (دولار)",
+    "monthlyIncomePlaceholder": "مثال: 1500",
+    "housingStatus": "الوضع السكني",
+    "housingPlaceholder": "اختر الوضع السكني",
+    "owned": "مملوك",
+    "rented": "مستأجر",
+    "livingWithFamily": "مع العائلة",
+    "homeless": "بلا مأوى / مأوى مؤقت"
+  },
+  "situation": {
+    "title": "وصف وضعك",
+    "financialSituation": "وضعك المالي الحالي",
+    "financialPlaceholder": "صِف وضعك المالي الحالي، نفقاتك الشهرية، وأي صعوبات مالية تواجهها...",
+    "employmentCircumstances": "ظروف العمل",
+    "employmentPlaceholder": "صِف تاريخك الوظيفي، وضعك الحالي، والتحديات التي تواجهها في إيجاد عمل...",
+    "reasonForApplying": "سبب التقديم",
+    "reasonPlaceholder": "اشرح سبب تقديمك لهذه المساعدة المالية وماذا ستعني لك ولعائلتك...",
+    "helpMeWrite": "ساعدني في الكتابة",
+    "aiAssistTitle": "مساعد الكتابة الذكي",
+    "aiAssistSubtitle": "إليك اقتراح نصي لهذا الحقل. يمكنك قبوله أو تعديله أو تجاهله.",
+    "accept": "قبول",
+    "discard": "تجاهل",
+    "aiLoading": "جارٍ إنشاء الاقتراح...",
+    "aiError": "فشل إنشاء الاقتراح. يُرجى المحاولة مرة أخرى أو الكتابة يدوياً.",
+    "aiErrorTimeout": "انتهت مهلة الطلب. يُرجى التحقق من اتصالك والمحاولة مرة أخرى.",
+    "chars": "حرف"
+  },
+  "buttons": {
+    "next": "التالي",
+    "back": "السابق",
+    "submit": "تقديم الطلب",
+    "submitting": "جارٍ التقديم..."
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "emailInvalid": "يُرجى إدخال بريد إلكتروني صحيح",
+    "phoneInvalid": "يُرجى إدخال رقم هاتف صحيح",
+    "minLength": "يجب أن يكون على الأقل {{min}} أحرف",
+    "maxLength": "يجب أن لا يتجاوز {{max}} حرفاً",
+    "minValue": "يجب أن يكون على الأقل {{min}}",
+    "nationalIdFormat": "يجب أن يتكون رقم الهوية من 6–20 حرفاً أو رقماً"
+  },
+  "success": {
+    "title": "تم تقديم الطلب!",
+    "subtitle": "تم تقديم طلبك بنجاح.",
+    "message": "استلمنا طلبك وسنراجعه قريباً. سيتم التواصل معك عبر البريد الإلكتروني الذي أدخلته.",
+    "refNumber": "رقم المرجع",
+    "startNew": "بدء طلب جديد"
+  },
+  "errors": {
+    "submitFailed": "فشل التقديم. يُرجى المحاولة مرة أخرى.",
+    "fixErrors": "يُرجى تصحيح الأخطاء أعلاه قبل المتابعة."
+  },
+  "progress": {
+    "saved": "تم الحفظ",
+    "saving": "جارٍ الحفظ..."
+  }
+}

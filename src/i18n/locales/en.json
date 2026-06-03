@@ -1,0 +1,116 @@
+{
+  "app": {
+    "title": "Social Support Portal",
+    "subtitle": "Financial Assistance Application",
+    "step": "Step",
+    "of": "of"
+  },
+  "nav": {
+    "language": "العربية"
+  },
+  "steps": {
+    "personal": "Personal Information",
+    "family": "Family & Financial",
+    "situation": "Your Situation"
+  },
+  "personal": {
+    "title": "Personal Information",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full legal name",
+    "nationalId": "National ID",
+    "nationalIdPlaceholder": "Enter your national ID number",
+    "dob": "Date of Birth",
+    "gender": "Gender",
+    "genderPlaceholder": "Select gender",
+    "genderMale": "Male",
+    "genderFemale": "Female",
+    "genderOther": "Other / Prefer not to say",
+    "address": "Street Address",
+    "addressPlaceholder": "Enter your street address",
+    "city": "City",
+    "cityPlaceholder": "Enter your city",
+    "state": "State / Province",
+    "statePlaceholder": "Enter your state or province",
+    "country": "Country",
+    "countryPlaceholder": "Enter your country",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+1 234 567 8900",
+    "email": "Email Address",
+    "emailPlaceholder": "you@example.com"
+  },
+  "family": {
+    "title": "Family & Financial Information",
+    "maritalStatus": "Marital Status",
+    "maritalPlaceholder": "Select marital status",
+    "single": "Single",
+    "married": "Married",
+    "divorced": "Divorced",
+    "widowed": "Widowed",
+    "dependents": "Number of Dependents",
+    "dependentsPlaceholder": "e.g. 2",
+    "employmentStatus": "Employment Status",
+    "employmentPlaceholder": "Select employment status",
+    "employed": "Employed (Full-time)",
+    "partTime": "Employed (Part-time)",
+    "selfEmployed": "Self-Employed",
+    "unemployed": "Unemployed",
+    "retired": "Retired",
+    "student": "Student",
+    "monthlyIncome": "Monthly Income (USD)",
+    "monthlyIncomePlaceholder": "e.g. 1500",
+    "housingStatus": "Housing Status",
+    "housingPlaceholder": "Select housing status",
+    "owned": "Owned",
+    "rented": "Rented",
+    "livingWithFamily": "Living with Family",
+    "homeless": "Homeless / Temporary Shelter"
+  },
+  "situation": {
+    "title": "Describe Your Situation",
+    "financialSituation": "Current Financial Situation",
+    "financialPlaceholder": "Describe your current financial situation, monthly expenses, and any financial hardships...",
+    "employmentCircumstances": "Employment Circumstances",
+    "employmentPlaceholder": "Describe your employment history, current situation, and any challenges you face in finding work...",
+    "reasonForApplying": "Reason for Applying",
+    "reasonPlaceholder": "Explain why you are applying for this financial assistance and what it would mean for you and your family...",
+    "helpMeWrite": "Help Me Write",
+    "aiAssistTitle": "AI Writing Assistant",
+    "aiAssistSubtitle": "Here is a suggested text for this field. You can accept, edit, or discard it.",
+    "accept": "Accept",
+    "discard": "Discard",
+    "aiLoading": "Generating suggestion...",
+    "aiError": "Failed to generate suggestion. Please try again or write manually.",
+    "aiErrorTimeout": "Request timed out. Please check your connection and try again.",
+    "chars": "characters"
+  },
+  "buttons": {
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit Application",
+    "submitting": "Submitting..."
+  },
+  "validation": {
+    "required": "This field is required",
+    "emailInvalid": "Please enter a valid email address",
+    "phoneInvalid": "Please enter a valid phone number",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must be at most {{max}} characters",
+    "minValue": "Must be at least {{min}}",
+    "nationalIdFormat": "National ID must be 6–20 alphanumeric characters"
+  },
+  "success": {
+    "title": "Application Submitted!",
+    "subtitle": "Your application has been successfully submitted.",
+    "message": "We have received your application and will review it shortly. You will be contacted at the email address you provided.",
+    "refNumber": "Reference Number",
+    "startNew": "Start New Application"
+  },
+  "errors": {
+    "submitFailed": "Submission failed. Please try again.",
+    "fixErrors": "Please fix the errors above before continuing."
+  },
+  "progress": {
+    "saved": "Progress saved",
+    "saving": "Saving..."
+  }
+}
